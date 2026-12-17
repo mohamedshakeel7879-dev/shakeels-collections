@@ -1,0 +1,60 @@
+/* Base .btn, .btn--gold, .btn--dark and .btn--outline live in styles/global.css
+   so plain links can use them too. These are the extra variants and sizes. */
+
+.btn svg {
+  flex-shrink: 0;
+}
+
+.btn--sm {
+  min-height: 36px;
+  padding: 0 var(--space-4);
+  font-size: var(--fs-xs);
+}
+
+.btn--lg {
+  min-height: 52px;
+  padding: 0 var(--space-6);
+  font-size: var(--fs-base);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn--icon-only {
+  padding: 0;
+  aspect-ratio: 1;
+}
+
+/* For black backgrounds (hero, footer) */
+.btn--outline-light {
+  border-color: rgba(255, 255, 255, 0.6);
+  color: var(--color-white);
+}
+
+.btn--outline-light:hover:not(:disabled) {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+}
+
+.btn--ghost {
+  color: var(--color-text);
+  letter-spacing: 0.04em;
+}
+
+.btn--ghost:hover:not(:disabled) {
+  background: var(--color-grey);
+}
+
+.btn--danger {
+  background: var(--color-danger);
+  color: var(--color-white);
+}
+
+.btn--danger:hover:not(:disabled) {
+  background: #8f1e18;
+}
+
+.btn--loading {
+  cursor: progress;
+}

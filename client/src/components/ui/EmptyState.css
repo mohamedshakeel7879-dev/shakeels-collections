@@ -1,0 +1,36 @@
+.empty-state {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+.empty-state__icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: var(--space-2);
+  border-radius: 50%;
+  background: var(--color-black);
+  color: var(--color-gold);
+}
+
+.empty-state__icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.empty-state__title {
+  font-size: var(--fs-lg);
+}
+
+.empty-state__message {
+  max-width: 42ch;
+  color: var(--color-text-muted);
+}
+
+.empty-state__action {
+  margin-top: var(--space-3);
+}

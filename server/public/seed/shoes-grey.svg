@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="shoes Grey"><defs><radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e6e1d8"/></radialGradient></defs><rect width="800" height="1000" fill="url(#bg)"/><ellipse cx="400.0" cy="880.0" rx="256.0" ry="25.0" fill="#000" opacity=".10"/><g transform="translate(-72 -190) scale(1.18)"><defs><linearGradient id="shshgrey" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#8b8e91"/><stop offset="1" stop-color="#56585c"/></linearGradient></defs>
+<path d="M 118 700 L 694 700 Q 712 730 680 748 L 150 748 Q 112 742 118 700 Z" fill="#e8e2d6"/>
+<path d="M 118 724 L 694 724" stroke="#fff" stroke-opacity=".18" stroke-width="3"/>
+<path d="M 135 702 Q 120 612 196 590 L 352 560 Q 418 540 468 518 Q 526 498 566 538 Q 642 600 684 652 Q 702 694 668 704 Z" fill="url(#shshgrey)"/>
+<path d="M 300 582 Q 380 548 470 522 Q 432 574 332 594 Z" fill="#3d3e40"/>
+<path d="M 466 568 Q 520 556 570 584" stroke="#3d3e40" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path d="M 506 563 L 528 563" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+<path d="M 470 540 Q 590 560 660 650" stroke="#8b8e91" stroke-width="2.5" stroke-dasharray="7 7" fill="none" opacity=".8"/>
+<path d="M 170 640 Q 260 610 330 600" stroke="#fff" stroke-opacity=".22" stroke-width="5" fill="none"/></g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="rings Rose Gold"><defs><radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e6e1d8"/></radialGradient></defs><rect width="800" height="1000" fill="url(#bg)"/><ellipse cx="400.0" cy="880.0" rx="256.0" ry="25.0" fill="#000" opacity=".10"/><g transform="translate(-88 -110) scale(1.22)"><defs><linearGradient id="rrirosegold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbb6a4"/>
+<stop offset=".45" stop-color="#c98f73"/><stop offset=".7" stop-color="#785545"/><stop offset="1" stop-color="#dbb6a4"/></linearGradient>
+<linearGradient id="gmrirosegold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f8f8"/><stop offset="1" stop-color="#878787"/></linearGradient></defs>
+<ellipse cx="400" cy="600" rx="178" ry="118" fill="none" stroke="url(#rrirosegold)" stroke-width="40"/>
+<ellipse cx="400" cy="600" rx="178" ry="118" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-dasharray="120 900"/>
+<path d="M 352 490 L 448 490 L 432 446 L 368 446 Z" fill="url(#rrirosegold)"/>
+<path d="M 368 446 L 432 446 L 452 410 L 400 360 L 348 410 Z" fill="url(#gmrirosegold)"/>
+<path d="M 348 410 L 452 410 M 400 360 L 380 410 L 400 446 L 420 410 Z" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none"/>
+<path d="M 470 360 l 8 -24 l 8 24 l 24 8 l -24 8 l -8 24 l -8 -24 l -24 -8 Z" fill="#fff" opacity=".85"/></g></svg>

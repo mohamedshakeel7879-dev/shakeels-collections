@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment files: never commit secrets
+.env
+.env.*
+!.env.example
+
+# Builds
+client/dist/
+dist/
+build/
+
+# Uploaded images (keep folders, ignore content)
+server/uploads/**
+!server/uploads/**/
+!server/uploads/**/.gitkeep
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Built-in artwork is part of the project
+!server/public/**

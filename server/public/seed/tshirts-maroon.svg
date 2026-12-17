@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="tshirts Maroon"><defs><radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e6e1d8"/></radialGradient></defs><rect width="800" height="1000" fill="url(#bg)"/><ellipse cx="400.0" cy="880.0" rx="256.0" ry="25.0" fill="#000" opacity=".10"/><defs><linearGradient id="ttsmaroon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#79353f"/><stop offset="1" stop-color="#591a23"/></linearGradient><linearGradient id="tltsmaroon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b1f2a"/><stop offset="1" stop-color="#46141b"/></linearGradient></defs>
+<path d="M 250 238 L 112 390 L 196 452 L 232 410 Z" fill="url(#tltsmaroon)"/>
+<path d="M 550 238 L 688 390 L 604 452 L 568 410 Z" fill="url(#tltsmaroon)"/>
+<path d="M 112 390 L 196 452 L 188 462 L 104 400 Z" fill="#46141b"/><path d="M 688 390 L 604 452 L 612 462 L 696 400 Z" fill="#46141b"/>
+<path d="M 330 222 Q 400 290 470 222 L 550 238 L 588 268 L 598 826 Q 400 846 202 826 L 212 268 L 250 238 Z" fill="url(#ttsmaroon)"/>
+<path d="M 330 222 Q 400 290 470 222" stroke="#46141b" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M 236 300 Q 262 560 236 820" stroke="#46141b" stroke-width="2" fill="none" opacity=".22"/>
+<path d="M 566 300 Q 540 560 566 820" stroke="#46141b" stroke-width="2" fill="none" opacity=".22"/>
+<path d="M 380 420 L 400 395 L 420 420 L 400 445 Z" fill="#D4AF37" opacity=".9"/></svg>

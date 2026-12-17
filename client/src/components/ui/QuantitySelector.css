@@ -1,0 +1,56 @@
+.qty {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--color-grey-mid);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+}
+
+.qty__btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  color: var(--color-text);
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.qty__btn:hover:not(:disabled) {
+  background: var(--color-grey);
+}
+
+.qty__btn:disabled {
+  color: #c4c4c4;
+  cursor: not-allowed;
+}
+
+.qty__input {
+  width: 48px;
+  min-height: 44px;
+  border: 0;
+  border-inline: 1px solid var(--color-grey-mid);
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  -moz-appearance: textfield;
+}
+
+.qty__input::-webkit-outer-spin-button,
+.qty__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.qty__input:focus {
+  outline: none;
+  background: #fffbea;
+}
+
+.qty--sm .qty__btn {
+  width: 34px;
+}
+
+.qty--sm .qty__input {
+  width: 40px;
+  min-height: 34px;
+  font-size: var(--fs-sm);
+}

@@ -1,0 +1,90 @@
+/*
+ * Shakeel'S Collections design tokens.
+ * Every colour, font, size and shadow in the app comes from here,
+ * so the brand stays consistent and can be adjusted in one place.
+ */
+:root {
+  /* ── Brand palette ── */
+  --color-black: #0b0b0b;
+  --color-charcoal: #171717;
+  --color-charcoal-soft: #222222;
+  --color-gold: #d4af37;
+  --color-gold-light: #e6c869;
+  --color-gold-dark: #b08f26;
+  --color-white: #ffffff;
+  --color-grey: #f5f5f5;
+  --color-grey-mid: #e4e4e4;
+  --color-text: #0b0b0b;
+  --color-text-muted: #6b6b6b;
+  --color-text-on-dark: #f2f2f2;
+  --color-text-muted-on-dark: #a8a8a8;
+
+  /* ── Status colours (kept muted to fit the luxury palette) ── */
+  --color-success: #2e7d4f;
+  --color-warning: #b7791f;
+  --color-danger: #b3261e;
+  --color-info: #2b6cb0;
+
+  /* Gold gradient, echoing the metallic logo */
+  --gradient-gold: linear-gradient(135deg, #b08f26 0%, #d4af37 45%, #f1d27a 60%, #d4af37 100%);
+
+  /* ── Typography ── */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --fs-2xl: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --fs-hero: clamp(2.25rem, 1.4rem + 3.6vw, 4.25rem);
+
+  --tracking-wide: 0.12em;
+  --tracking-wider: 0.28em;
+
+  /* ── Spacing (4px scale) ── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* ── Layout ── */
+  --container-max: 1280px;
+  --container-pad: clamp(1rem, 0.5rem + 2vw, 2rem);
+  --navbar-height: 72px;
+
+  /* ── Shape & depth ── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.14);
+  --shadow-gold: 0 8px 28px rgba(212, 175, 55, 0.25);
+
+  /* ── Motion (subtle, per the brief) ── */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration: 280ms;
+
+  /* ── Layers ── */
+  --z-dropdown: 100;
+  --z-navbar: 200;
+  --z-drawer: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* ── Breakpoints (reference only; CSS vars cannot be used in media queries) ──
+     mobile  < 640px
+     tablet  640px – 1023px
+     desktop ≥ 1024px */
+}

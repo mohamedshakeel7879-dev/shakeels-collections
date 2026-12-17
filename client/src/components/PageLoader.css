@@ -1,0 +1,20 @@
+.page-loader {
+  display: grid;
+  place-items: center;
+  min-height: 50vh;
+}
+
+.page-loader__ring {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--color-grey-mid);
+  border-top-color: var(--color-gold);
+  border-radius: 50%;
+  animation: page-loader-spin 0.8s linear infinite;
+}
+
+@keyframes page-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

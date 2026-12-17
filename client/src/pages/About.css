@@ -1,0 +1,117 @@
+.about-hero {
+  padding-block: var(--space-8);
+}
+
+.about-hero h1 {
+  font-size: var(--fs-hero);
+}
+
+.about-hero__tagline {
+  font-size: var(--fs-xl);
+  color: var(--color-gold) !important;
+}
+
+.about-story,
+.about-craft {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.about-story__image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.about-story__image img {
+  width: 100%;
+  height: auto;
+}
+
+.about-story__text {
+  display: grid;
+  gap: var(--space-4);
+  font-size: var(--fs-md);
+  color: #3b3b3b;
+}
+
+.about-story__lead {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: 1.35;
+  color: var(--color-text);
+  padding-left: var(--space-5);
+  border-left: 3px solid var(--color-gold);
+}
+
+.about-mv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.about-mv article {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-7);
+  border: 1px solid #2a2a2a;
+  border-radius: var(--radius-lg);
+  background: var(--color-charcoal);
+}
+
+.about-mv__icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+}
+
+.about-mv h2 {
+  font-size: var(--fs-xl);
+  color: var(--color-white);
+}
+
+.about-mv p {
+  font-size: var(--fs-md);
+  color: var(--color-text-muted-on-dark);
+}
+
+.about-craft__text {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.about-craft__text h2 {
+  font-size: var(--fs-2xl);
+}
+
+.about-craft__quote {
+  font-family: var(--font-script);
+  font-size: var(--fs-2xl);
+  color: var(--color-gold-dark);
+}
+
+@media (max-width: 1023px) {
+  .about-story,
+  .about-craft,
+  .about-mv {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .about-craft__text {
+    order: 2;
+  }
+}
+
+@media (max-width: 639px) {
+  .about-mv article {
+    padding: var(--space-5);
+  }
+}

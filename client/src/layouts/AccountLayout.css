@@ -1,0 +1,70 @@
+.account {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: var(--space-7);
+  align-items: start;
+  padding-block: var(--space-6) var(--space-8);
+}
+
+.account__nav {
+  position: sticky;
+  top: calc(var(--navbar-height) + var(--space-4));
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid var(--color-grey-mid);
+  border-radius: var(--radius-lg);
+}
+
+.account__nav a,
+.account__nav button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  text-align: left;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.account__nav a:hover,
+.account__nav button:hover {
+  background: var(--color-grey);
+}
+
+.account__nav a.active {
+  background: var(--color-black);
+  color: var(--color-gold);
+}
+
+.account__content {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.account__content h2 {
+  font-size: var(--fs-xl);
+}
+
+@media (max-width: 1023px) {
+  .account {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .account__nav {
+    position: static;
+    display: flex;
+    overflow-x: auto;
+    padding: var(--space-2);
+  }
+
+  .account__nav a,
+  .account__nav button {
+    flex-shrink: 0;
+    padding: var(--space-2) var(--space-3);
+  }
+}

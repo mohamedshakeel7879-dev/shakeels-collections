@@ -1,0 +1,40 @@
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+}
+
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-text-muted);
+}
+
+.breadcrumbs a {
+  transition: color var(--duration-fast) var(--ease);
+}
+
+.breadcrumbs a:hover {
+  color: var(--color-gold-dark);
+}
+
+.breadcrumbs [aria-current='page'] {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.breadcrumbs--dark li {
+  color: var(--color-text-muted-on-dark);
+}
+
+.breadcrumbs--dark [aria-current='page'] {
+  color: var(--color-white);
+}
+
+.breadcrumbs--dark a:hover {
+  color: var(--color-gold);
+}

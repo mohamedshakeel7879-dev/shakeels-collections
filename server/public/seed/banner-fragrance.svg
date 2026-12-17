@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img" aria-label="banner-fragrance"><defs><radialGradient id="dbg" cx="72%" cy="50%" r="70%"><stop offset="0" stop-color="#2a2519"/><stop offset=".55" stop-color="#121212"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs><rect width="1600" height="800" fill="url(#dbg)"/><path d="M 80.0 736.0 Q 880.0000000000001 496.0 1632.0 624.0" stroke="#D4AF37" stroke-width="5.0" fill="none" opacity="0.5"/><path d="M 192.0 784.0 Q 960.0 560.0 1632.0 688.0" stroke="#D4AF37" stroke-width="2.0" fill="none" opacity="0.3"/><g transform="translate(760 130) scale(0.66)"><defs><linearGradient id="gpeamber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c99a5f"/><stop offset="1" stop-color="#80541d"/></linearGradient><linearGradient id="cpeamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a0a0a0"/><stop offset="1" stop-color="#121212"/></linearGradient>
+<linearGradient id="npeamber" x1="0" x2="1"><stop offset="0" stop-color="#b08f26"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#b08f26"/></linearGradient></defs>
+<rect x="250" y="395" width="300" height="470" rx="34" fill="url(#gpeamber)" opacity=".96"/>
+<rect x="268" y="415" width="264" height="430" rx="24" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+<rect x="282" y="430" width="26" height="380" rx="13" fill="#fff" opacity=".28"/>
+<rect x="360" y="345" width="80" height="60" fill="url(#npeamber)"/>
+<rect x="322" y="200" width="156" height="150" rx="14" fill="url(#cpeamber)"/>
+<rect x="336" y="212" width="18" height="126" rx="9" fill="#fff" opacity=".18"/>
+<rect x="318" y="560" width="164" height="150" fill="#0b0b0b" opacity=".88"/>
+<rect x="326" y="568" width="148" height="134" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<text x="400" y="645" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#D4AF37">S</text>
+<text x="400" y="684" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#f4f4f4">SHAKEEL'S</text></g><g transform="translate(980 50) scale(0.78)"><defs><linearGradient id="gpegold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6b86b"/><stop offset="1" stop-color="#8c7028"/></linearGradient><linearGradient id="cpegold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a0a0a0"/><stop offset="1" stop-color="#121212"/></linearGradient>
+<linearGradient id="npegold" x1="0" x2="1"><stop offset="0" stop-color="#b08f26"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#b08f26"/></linearGradient></defs>
+<rect x="250" y="395" width="300" height="470" rx="34" fill="url(#gpegold)" opacity=".96"/>
+<rect x="268" y="415" width="264" height="430" rx="24" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+<rect x="282" y="430" width="26" height="380" rx="13" fill="#fff" opacity=".28"/>
+<rect x="360" y="345" width="80" height="60" fill="url(#npegold)"/>
+<rect x="322" y="200" width="156" height="150" rx="14" fill="url(#cpegold)"/>
+<rect x="336" y="212" width="18" height="126" rx="9" fill="#fff" opacity=".18"/>
+<rect x="318" y="560" width="164" height="150" fill="#0b0b0b" opacity=".88"/>
+<rect x="326" y="568" width="148" height="134" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<text x="400" y="645" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#D4AF37">S</text>
+<text x="400" y="684" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#f4f4f4">SHAKEEL'S</text></g><g transform="translate(1210 150) scale(0.62)"><defs><linearGradient id="gpecrystal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d5dee4"/><stop offset="1" stop-color="#8b939a"/></linearGradient><linearGradient id="cpecrystal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dabb54"/><stop offset="1" stop-color="#d4af37"/></linearGradient>
+<linearGradient id="npecrystal" x1="0" x2="1"><stop offset="0" stop-color="#b08f26"/><stop offset=".5" stop-color="#f1d27a"/><stop offset="1" stop-color="#b08f26"/></linearGradient></defs>
+<rect x="250" y="395" width="300" height="470" rx="34" fill="url(#gpecrystal)" opacity=".96"/>
+<rect x="268" y="415" width="264" height="430" rx="24" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+<rect x="282" y="430" width="26" height="380" rx="13" fill="#fff" opacity=".28"/>
+<rect x="360" y="345" width="80" height="60" fill="url(#npecrystal)"/>
+<rect x="322" y="200" width="156" height="150" rx="14" fill="url(#cpecrystal)"/>
+<rect x="336" y="212" width="18" height="126" rx="9" fill="#fff" opacity=".18"/>
+<rect x="318" y="560" width="164" height="150" fill="#0b0b0b" opacity=".88"/>
+<rect x="326" y="568" width="148" height="134" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<text x="400" y="645" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#D4AF37">S</text>
+<text x="400" y="684" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#f4f4f4">SHAKEEL'S</text></g></svg>

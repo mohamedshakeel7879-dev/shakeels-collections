@@ -1,0 +1,137 @@
+.contact-hero__lead {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--color-gold) !important;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.contact__info {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.contact__info h2,
+.contact__form h2 {
+  font-size: var(--fs-xl);
+}
+
+.contact__list {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.contact__list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.contact__list small {
+  display: block;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.contact__list a,
+.contact__list span:not(.contact__icon) {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact__list a:hover {
+  color: var(--color-gold-dark);
+}
+
+.contact__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-black);
+  color: var(--color-gold);
+}
+
+.contact__whatsapp {
+  width: fit-content;
+  background: #25d366;
+  color: var(--color-white);
+}
+
+.contact__whatsapp:hover {
+  background: #1ebe5a;
+}
+
+.contact__support {
+  padding: var(--space-5);
+  background: var(--color-grey);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+}
+
+.contact__support h3 {
+  margin-bottom: var(--space-2);
+  font-size: var(--fs-md);
+}
+
+.contact__support p {
+  color: var(--color-text-muted);
+}
+
+.contact__form {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+}
+
+.contact__form .form-grid {
+  width: 100%;
+}
+
+.contact-map {
+  position: relative;
+  height: 420px;
+  background: var(--color-grey);
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0.35) contrast(1.05);
+}
+
+.contact-map__link {
+  position: absolute;
+  left: 50%;
+  bottom: var(--space-5);
+  transform: translateX(-50%);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 1023px) {
+  .contact {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 639px) {
+  .contact__form {
+    justify-items: stretch;
+  }
+
+  .contact-map {
+    height: 320px;
+  }
+}

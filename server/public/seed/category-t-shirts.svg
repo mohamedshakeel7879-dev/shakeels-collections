@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="t-shirts category"><defs><radialGradient id="dbg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#2a2519"/><stop offset=".55" stop-color="#121212"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs><rect width="800" height="1000" fill="url(#dbg)"/><path d="M 40.0 920.0 Q 440.00000000000006 620.0 816.0 780.0" stroke="#D4AF37" stroke-width="2.5" fill="none" opacity="0.35"/><path d="M 96.0 980.0 Q 480.0 700.0 816.0 860.0" stroke="#D4AF37" stroke-width="1" fill="none" opacity="0.21"/><defs><linearGradient id="ttsblack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#333335"/><stop offset="1" stop-color="#18181a"/></linearGradient><linearGradient id="tltsblack" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d1d1f"/><stop offset="1" stop-color="#131314"/></linearGradient></defs>
+<path d="M 250 238 L 112 390 L 196 452 L 232 410 Z" fill="url(#tltsblack)"/>
+<path d="M 550 238 L 688 390 L 604 452 L 568 410 Z" fill="url(#tltsblack)"/>
+<path d="M 112 390 L 196 452 L 188 462 L 104 400 Z" fill="#131314"/><path d="M 688 390 L 604 452 L 612 462 L 696 400 Z" fill="#131314"/>
+<path d="M 330 222 Q 400 290 470 222 L 550 238 L 588 268 L 598 826 Q 400 846 202 826 L 212 268 L 250 238 Z" fill="url(#ttsblack)"/>
+<path d="M 330 222 Q 400 290 470 222" stroke="#131314" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M 236 300 Q 262 560 236 820" stroke="#131314" stroke-width="2" fill="none" opacity=".22"/>
+<path d="M 566 300 Q 540 560 566 820" stroke="#131314" stroke-width="2" fill="none" opacity=".22"/>
+<path d="M 380 420 L 400 395 L 420 420 L 400 445 Z" fill="#D4AF37" opacity=".9"/></svg>
